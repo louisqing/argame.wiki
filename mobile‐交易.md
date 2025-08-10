@@ -12,15 +12,19 @@
 
 # 快捷入口
 <img width="451" height="118" alt="image" src="https://github.com/user-attachments/assets/c67611b7-018c-46c8-9a6b-1322934455ca" />
+
 ## 涨跌排行
 * 按照今日数据排序，分为涨、跌进行排序
 <img width="399" height="822" alt="image" src="https://github.com/user-attachments/assets/f0a3e767-e701-4c30-9210-55636e8ec35c" />
+
 ## 排行榜
 * 游客身份不统计
 <img width="851" height="315" alt="image" src="https://github.com/user-attachments/assets/41d5111d-be33-4ea7-9bc2-c7852c3ed51a" />
+
 ## 快速入门
 * 待定
 * 目前只是文档
+
 ## 联系客服
 * 跳转到客服
 
